@@ -1,0 +1,3 @@
+/Users/gabrielemargaglio/dev/ExpenseTracker/cmake-build-debug/CMakeFiles/ExpenseTracker.dir
+/Users/gabrielemargaglio/dev/ExpenseTracker/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/gabrielemargaglio/dev/ExpenseTracker/cmake-build-debug/CMakeFiles/rebuild_cache.dir
